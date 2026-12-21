@@ -1,0 +1,107 @@
+
+const products = [
+  {
+    id: 1,
+    title: "Сушка и рельеф",
+    category: "training",
+    price: 1500,
+    isAvailable: true,
+    description: "Программа на 4 недели: 3 жиросжигающие тренировки в неделю и рацион на 1600–1800 ккал.",
+    badge: "Похудение",
+    badgeClass: "bg-success",
+    image: "images/catalog1.jpg",
+    imageAlt: "Сушка и рельеф",
+    link: "product.html#pane-dry"
+  },
+  {
+    id: 2,
+    title: "Массонабор Pro",
+    category: "training",
+    price: 2000,
+    isAvailable: true,
+    description: "Силовой сплит для тренажёрного зала и меню с профицитом калорий (2800–3200 ккал).",
+    badge: "Хит",
+    badgeClass: "bg-warning text-dark",
+    image: "images/catalog2.jpg",
+    imageAlt: "Массонабор Pro",
+    link: "product.html#pane-mass"
+  },
+  {
+    id: 3,
+    title: "Баланс и тонус",
+    category: "training",
+    price: 1200,
+    isAvailable: true,
+    description: "Поддержание стабильного веса, умеренные тренировки и сбалансированное КБЖУ на каждый день.",
+    badge: "Скидка",
+    badgeClass: "bg-danger",
+    image: "images/catalog3.jpg",
+    imageAlt: "Баланс и тонус",
+    link: "product.html#pane-balance"
+  },
+  {
+    id: 4,
+    title: "Рацион «Лёгкий старт»",
+    category: "nutrition",
+    price: 900,
+    isAvailable: true,
+    description: "Готовое меню на 1600 ккал из доступных продуктов со списком покупок на каждую неделю.",
+    badge: "Питание",
+    badgeClass: "bg-info text-dark",
+    image: "images/catalog4.jpg",
+    imageAlt: "Рацион Лёгкий старт",
+    link: "product.html#pane-diet1600"
+  },
+  {
+    id: 5,
+    title: "Рацион «Сила и масса»",
+    category: "nutrition",
+    price: 1100,
+    isAvailable: true,
+    description: "Высокобелковый рацион на 3000 ккал для восстановления после силовых тренировок.",
+    badge: "Новинка",
+    badgeClass: "bg-primary",
+    image: "images/catalog5.jpg",
+    imageAlt: "Рацион Сила и масса",
+    link: "product.html#pane-diet3000"
+  },
+  {
+    id: 6,
+    title: "Домашний фитнес",
+    category: "training",
+    price: 1000,
+    isAvailable: true,
+    description: "Тренировки дома с собственным весом и резинками по 35 минут.",
+    badge: "Без зала",
+    badgeClass: "bg-secondary",
+    image: "images/catalog6.jpg",
+    imageAlt: "Домашний фитнес",
+    link: "product.html#pane-home"
+  },
+  {
+    id: 7,
+    title: "Силовая база",
+    category: "training",
+    price: 1800,
+    isAvailable: true,
+    description: "Базовая программа силовых тренировок для развития силы и выносливости.",
+    badge: "Для зала",
+    badgeClass: "bg-success",
+    image: "images/catalog2.jpg",
+    imageAlt: "Силовая база",
+    link: "product.html#pane-strength"
+  },
+  {
+    id: 8,
+    title: "Рацион «Здоровый баланс»",
+    category: "nutrition",
+    price: 1300,
+    isAvailable: true,
+    description: "Сбалансированное меню на неделю с простыми рецептами и списком продуктов.",
+    badge: "Рацион",
+    badgeClass: "bg-info text-dark",
+    image: "images/catalog4.jpg",
+    imageAlt: "Здоровый баланс",
+    link: "product.html#pane-healthy-balance"
+  }
+];

@@ -71,7 +71,7 @@
             <div class="alert alert-info" role="alert">
               Заполните анкету. Поля со звёздочкой (*) обязательны для заполнения.
             </div>
-            <form>
+            <form id="orderForm">
               <div class="row g-3">
                 <div class="col-12 col-md-6">
                   <label for="order-name" class="form-label">Ваше имя *</label>
@@ -94,9 +94,12 @@
                     <option selected>Выберите из списка</option>
                     <option value="weight-loss">Сушка и рельеф (Похудение)</option>
                     <option value="mass-gain">Массонабор Pro (Набор массы)</option>
+                    <option value="mass-gain">Баланс и тонус</option>
                     <option value="balance">Легкий старт (1600 ккал)</option>
                     <option value="balance">Сила и масса (3000 ккал)</option>
                     <option value="balance">Домашний фитнес (Без зала)</option>
+                    <option value="balance">Силовая база</option>
+                    <option value="balance">Здоровый баланс</option>
                   </select>
                 </div>
                 <div class="col-12">
@@ -117,6 +120,9 @@
                 </div>
               </div>
             </form>
+            <div id="order-success" class="alert alert-success mt-3 d-none" role="status" aria-live="polite">
+              Заявка успешно отправлена.
+            </div>
           </div>
         </div>
       </div>
@@ -175,5 +181,30 @@
 
   <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="js/theme.js"></script>
+  <script>
+  const orderForm = document.getElementById("orderForm");
+  const orderSuccess = document.getElementById("order-success");
+
+  orderForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    if (!orderForm.checkValidity()) {
+      orderForm.reportValidity();
+      return;
+    }
+
+    orderForm.reset();
+
+    orderSuccess.classList.remove("d-none");
+
+    orderSuccess.scrollIntoView({
+      behavior: "smooth",
+      block: "center"
+    });
+  });
+  orderForm.addEventListener("reset", function () {
+    orderSuccess.classList.add("d-none");
+  });
+</script>
 </body>
 </html>
