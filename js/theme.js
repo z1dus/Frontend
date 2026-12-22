@@ -1,7 +1,3 @@
-/*
- * No Pain, No Gain — переключатель темы.
- * Подключить перед закрывающим </body>.
- */
 (() => {
   const root = document.documentElement;
   const storageKey = "nopain-theme";
